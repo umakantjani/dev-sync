@@ -1,0 +1,6 @@
+# Projects synced by /push-all and /pull-all.
+# One folder name per line, relative to ~/Developer. Lines starting with # are ignored.
+CutTO-v0.2
+DeadStockCamera
+DeadStockMeter
+dev-sync
